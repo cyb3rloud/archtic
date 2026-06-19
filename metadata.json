@@ -1,0 +1,6 @@
+{
+  "name": "Architects Inspiration & Live CAD Network",
+  "description": "An interactive inspiration board, LinkedIn-style bid search, and real-time collaborative vector CAD sandbox for architects and clients with instant AI design reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
